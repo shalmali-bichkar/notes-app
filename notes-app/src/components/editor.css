@@ -1,0 +1,22 @@
+.editor-wrapper {
+  height: calc(100vh - 60px); /* Or calc(100vh - 60px) if you have a navbar */
+  width: 100%;
+}
+
+.editor-wrapper .ck.ck-editor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.editor-wrapper .ck.ck-editor__main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor-wrapper .ck-editor__editable_inline {
+  flex-grow: 1;
+  overflow-y: auto;
+}

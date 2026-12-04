@@ -1,0 +1,38 @@
+1. npm init
+
+2. npm install express cors dotenv pg
+3. npm install -D typescript tsx @types/node @types/express @types/cors @types/pg
+
+4. npx tsc --init 
+
+5. in package.json add :
+ -"scripts": {
+  "dev": "tsx watch src/server.ts",
+  "build": "tsc",
+  "start": "node dist/server.js"
+ }
+ -"type": "module"
+
+6. in tsconfic.json, paste the contents (they are currently in file, refer to them)
+
+7. for database config, create the 
+ -sudo systemctl start postgresql
+ -sudo systemctl start postgresql
+ -creating the database
+    sudo -u postgres psql
+    CREATE DATABASE notes;
+    GRANT USAGE, CREATE ON SCHEMA public TO notes_user;
+    CREATE USER notes_user WITH PASSWORD 'notes123';
+    GRANT ALL PRIVILEGES ON DATABASE notes_db TO notes_user;
+    \c notes_db
+    GRANT USAGE, CREATE ON SCHEMA public TO notes_user;
+    \q
+ -using schema to actually create table
+    psql -U notes_user -d notes_db -h localhost -f sql/schema.sql //create the database using schema
+
+
+
+***imp
+notes - notes_user - notes123
+
+ 

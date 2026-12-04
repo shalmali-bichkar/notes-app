@@ -46,7 +46,7 @@ export default function DialogDemo() {
     <Dialog>
       
         <DialogTrigger asChild>
-          <Button className="h-[50px] text-[20px] left-3 absolute bottom-0 mb-8 z-10 bg-pink-300 rounded-2xl" >
+          <Button className="h-[50px] text-[20px] right-3 absolute bottom-0 mb-8 z-10 bg-pink-300 rounded-2xl" >
             Create new note
             <div className = "flex justify-center items-center  w-[36px] h-[36px] bg-amber-50 text-black rounded-full"> + </div>
           </Button>

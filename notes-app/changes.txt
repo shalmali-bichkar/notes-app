@@ -1,0 +1,11 @@
+move create note option to side,
+fix scrolling, 
+add header to ckeditor too 
+hide tags and all bar 
+change name and logo
+change url for edit
+
+3/12/26
+-for editor add the title and everything in header nd keep logo of header(use higher componnents)
+-add a back button(in view)
+-
