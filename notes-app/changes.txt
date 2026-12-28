@@ -9,3 +9,32 @@ change url for edit
 -for editor add the title and everything in header nd keep logo of header(use higher componnents)
 -add a back button(in view)
 -
+
+
+6/12/26
+-for delete after pagination fech using getall not local state updation
+
+future scope- folders
+
+
+select 
+	n.id, 
+	n.title, 
+	n.description, 
+	n.content, 
+	coalesce(
+		json_agg(
+			json_build_object(
+				'id', t.id,
+				'name', t.name
+			)
+		)filter(where t.id is not null),
+		'[]'::json
+	)as tags
+from notes as n
+left join tags_notes as tn on n.id = tn.note_id
+left join tags as t on t.id = tn.tag_id
+group by n.id, n.title,n.description, n.content;
+
+
+24 - create id in backend
